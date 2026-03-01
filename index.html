@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Garcia’s Tire Shop LLC #2 | Tire Shop in Albuquerque NM</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --gold: #caa74a;
+            --dark: #0e0e0e;
+            --gray: #1a1a1a;
+            --light: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: var(--dark);
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #000;
+            border-bottom: 1px solid rgba(202, 167, 74, .4);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: var(--gold);
+            letter-spacing: 1px;
+        }
+
+        .logo img {
+            height: 85px;
+            width: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .hero {
+            padding: 160px 8%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            background: linear-gradient(to right, rgba(0, 0, 0, .9), rgba(0, 0, 0, .6)),
+                url('https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/530656715_122135417336802545_5101685646008868724_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2a1932&_nc_eui2=AeE2E0NSVXRbyeCmbSch55nJnLamBaFUGKmctqYFoVQYqYQA_zXD6WaNgti-TyncGz5IX0ZaDzeh6ShRnhDq_n61&_nc_ohc=oNA5Nn3_VBYQ7kNvwGbvQmh&_nc_oc=AdkYfyloVgrZa7qxhd-G05wSMFM8oS1Rj2v2DTi6pd8JtcbeMw6gO2N8yueQcWaKGde0ziWDtABD1fC06c0E280x&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=B9H5pChbYIJlzvoFaX7MSw&_nc_ss=8&oh=00_AftSs5ZhqH3M0wBxDxrzMveBiHfki0jcpMFvLI1eeukbfQ&oe=69A92B53') center/cover;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 700;
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 500px;
+            margin-bottom: 40px;
+            color: #ddd;
+        }
+
+        .btn {
+            background: var(--gold);
+            color: black;
+            padding: 15px 35px;
+            font-weight: 700;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #e5c76b;
+        }
+
+        .section {
+            padding: 120px 8%;
+        }
+
+        .section-title {
+            font-size: 38px;
+            margin-bottom: 60px;
+            color: var(--gold);
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .service-box {
+            background: var(--gray);
+            border-left: 4px solid var(--gold);
+            padding: 30px;
+            transition: .3s;
+        }
+
+        .service-box:hover {
+            background: #222;
+            transform: translateY(-6px);
+        }
+
+        .service-box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .service-box h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .cta-section {
+            background: linear-gradient(45deg, #000, #111);
+            padding: 100px 8%;
+            text-align: center;
+            border-top: 1px solid rgba(202, 167, 74, .3);
+            border-bottom: 1px solid rgba(202, 167, 74, .3);
+        }
+
+        .cta-section h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        /* LOCATION */
+
+        .location {
+            background: #000;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .map-container {
+            border: 3px solid var(--gold);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        footer {
+            background: #000;
+            padding: 40px;
+            text-align: center;
+            color: #888;
+            font-size: 14px;
+        }
+
+        @media(max-width:768px) {
+            .hero {
+                align-items: center;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://scontent-den2-1.xx.fbcdn.net/v/t39.30808-6/484868973_122102133362802545_3494128153383288907_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=103&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeGYhTLPvh0VrxuTHviML5D_c7HcHUEoLI1zsdwdQSgsjX6hqTq7tRWeNl0pJMy4UgsuiODlb9mFHEx4BeGpYaEB&_nc_ohc=Fz1gRLhCku0Q7kNvwGSrgmC&_nc_oc=AdmN2jRW9Bm8ptQq0ebpb8CFRrGcOo6IkCJXVB_1uxFYx11VhPBDn_DspBoRfPancfNszKfnx5kbsNbuugE1cAAZ&_nc_zt=23&_nc_ht=scontent-den2-1.xx&_nc_gid=DYWOvuGHRWGWEcdxg5o8XQ&_nc_ss=8&oh=00_AftIdqTmN89qomznxWmqmPAth8Pn6dvJBdPl0mPurKo4vA&oe=69A936DE"
+                alt="Garcia’s Tire Shop Logo">
+        </div>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="tel:+15052255193">Call Now</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Your Trusted <span>Tire Experts</span> in Albuquerque</h1>
+        <p>New Tires • Used Tires • Flat Repair • Mount & Balance</p>
+        <a href="tel:+15052255193" class="btn">Call Today</a>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-box">
+                <img src="https://libertyvillequicklane.com/sites/default/files/styles/fullsize/public/pictures/rack-of-new-tires.jpg"
+                    alt="">
+                <h3>New Tires</h3>
+                <p>Premium brands and affordable pricing for all vehicle types.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://www.tires-easy.com/blog/wp-content/uploads/2023/12/26232508/steptodown.com112078.jpg"
+                    alt="">
+                <h3>Used Tires</h3>
+                <p>Inspected and reliable used tires at competitive prices.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://mercuryautotransport.com/wp-content/uploads/elementor/thumbs/car-spark-plug-tune-up-po8rf5q2a51g56eisyr1vq5b6luyvh9sxck2re1yr4.jpg"
+                    alt="">
+                <h3>Tune-Up</h3>
+                <p>Engine diagnostics and performance tune-ups.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://www.metromotor.com/sites/default/files/Oil%20Change%20in%20DC%20Maryland%20and%20Northern%20Virginia.jpg"
+                    alt="">
+                <h3>Oil Change</h3>
+                <p>Quick oil change service to keep your engine running smooth.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="https://www.meineke.com/_next/image/?url=https%3A%2F%2Fimages.ctfassets.net%2Fdkq07unc94tv%2F22yQ5GXhvnsQVhCF92cW4J%2Fa84c205c2533451beab07cdf844fce4d%2Fhow-do-brakes-work.jpg&w=1920&q=75"
+                    alt="">
+                <h3>Brakes</h3>
+                <p>Brake inspection, repair and replacement services.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+        <h2>Need Tires Today?</h2>
+        <a href="tel:+15052255193" class="btn">Call Now</a>
+    </section>
+
+    <section class="section location" id="location">
+        <h2 class="section-title">Visit Our Location</h2>
+
+        <div class="contact-grid">
+
+            <div>
+                <p><strong>Address:</strong><br>12609 Central Ave, <br>Albuquerque, NM 87121</p>
+                <br>
+                <p><strong>Phone:</strong><br>+1 (505) 225-5193</p>
+                <br>
+                <p><strong>Hours:</strong><br>
+                    Monday – Saturday: 9:00 AM – 6:00 PM<br>
+                    Sunday: Closed
+                </p>
+                <br>
+                <a href="https://maps.app.goo.gl/MtTVvGmkegr1rCPd9" target="_blank"
+                    class="btn">Get Directions</a>
+            </div>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3265.507049494528!2d-106.50719730715244!3d35.06906167333545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8718a188462b82a5%3A0xaf78d5942abe1a00!2sGarcia%E2%80%99s%20Tire%20Shop%20LLC%20%232!5e0!3m2!1ses!2sus!4v1772322935150!5m2!1ses!2sus"
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Garcia’s Tire Shop LLC #2 | Albuquerque NM
+        <br>
+        Professional • Reliable • Affordable
+    </footer>
+
+</body>
+
+</html>
